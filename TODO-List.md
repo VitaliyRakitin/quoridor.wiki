@@ -16,3 +16,7 @@
 
 # Процесс игры:
 * Написать классы Match, BasePlayer, NetworkPlayer и взаимодействие c UIAdapter.
+
+# Общее
+* Сделать каркас класса **GameLogic**
+* Сделать каркас класса **UIAdapter**
